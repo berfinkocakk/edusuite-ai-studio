@@ -1,0 +1,7 @@
+{
+  "name": "EduSuite AI",
+  "description": "An all-in-one educational AI suite featuring Lesson Prep Assistant, Socratic Student Chatbot, and Essay Grader & Feedback Engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
